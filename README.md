@@ -116,3 +116,24 @@ Developed by Adam Anwar as an exploration into bare-metal memory structures and 
 ## License
 
 MIT License. See [LICENSE](LICENSE) for terms.
+
+
+## Support
+Submit issues, questions, or bug reports to the GitHub issue tracker:
+https://github.com/ADM1SH/custom-malloc---c-/issues
+
+
+## Roadmap
+* [x] Core architecture and baseline implementation.
+* [x] Functional verification and test coverage.
+* [ ] Add thread-safe allocation using pthread mutexes
+* [ ] Implement buddy allocation alternative tier
+
+
+## Contributing
+Contributions are welcome.
+1. Fork the repository.
+2. Create a feature branch: `git checkout -b feature/improvement`.
+3. Commit your changes: `git commit -m "feat: enhance functionality"`.
+4. Push to the branch: `git push origin feature/improvement`.
+5. Open a Pull Request.
